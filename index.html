@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Find and book DJs, bands, comedians and more for your event.">
+  <title>Sample 6 — Book talent for your event</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sample 6 home">Sample <span>6</span></a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#categories">Browse talent</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#featured">Featured</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="language-button" aria-expanded="false" aria-label="Choose language">
+        🇺🇸 <span>EN</span>⌄
+      </button>
+      <button class="button button-small" data-open-quote>Get a Quote</button>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="language-menu header-language-menu" hidden>
+      <button data-language="EN">🇺🇸 English</button>
+      <button data-language="ES">🇪🇸 Español</button>
+      <button data-language="FR">🇫🇷 Français</button>
+    </div>
+
+    <nav class="mobile-menu" aria-label="Mobile navigation">
+      <a href="#categories">Browse talent</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#featured">Featured talent</a>
+      <button data-open-quote>Get a Quote <span>↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-light hero-light-one"></div>
+        <div class="hero-light hero-light-two"></div>
+        <div class="hero-crowd"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> THE STAGE IS YOURS</div>
+        <h1>Book world-class<br><em>talent</em> for your event</h1>
+        <p>Connect with top DJs, bands, comedians, and more. Get free quotes in minutes and book with confidence.</p>
+
+        <form class="search-form" id="talent-search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="What type of talent are you looking for?"
+            aria-label="Search talent"
+          >
+          <button type="submit" aria-label="Search">→</button>
+        </form>
+
+        <div class="quick-links">
+          <span>Popular:</span>
+          <a href="#categories" data-search="DJs">DJs</a>
+          <a href="#categories" data-search="Bands">Bands</a>
+          <a href="#categories" data-search="Comedians">Comedians</a>
+        </div>
+
+        <div class="hero-proof">
+          <div class="proof-avatars" aria-hidden="true"><i>J</i><i>M</i><i>A</i><i>+</i></div>
+          <span><b>10,000+</b> events made unforgettable</span>
+          <span class="proof-stars">★★★★★ <small>4.9/5</small></span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#how-it-works"><span></span> SCROLL TO EXPLORE</a>
+      <div class="hero-index"><span>01</span> / 04</div>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark-eyebrow">SIMPLE BY DESIGN</div>
+          <h2>How it <em>works</em></h2>
+        </div>
+        <p>Three simple steps to book talent in minutes.</p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-top"><span class="step-number">01</span><span class="step-symbol">↗</span></div>
+          <div class="step-line"></div>
+          <h3>Send a request</h3>
+          <p>Browse talent or tell us your vision and we’ll match you with the right fit for your event.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-top"><span class="step-number">02</span><span class="step-symbol">✳</span></div>
+          <div class="step-line"></div>
+          <h3>Receive free quotes</h3>
+          <p>Get a clear breakdown of pricing and details so you know exactly what to expect before you book.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-top"><span class="step-number">03</span><span class="step-symbol">✓</span></div>
+          <div class="step-line"></div>
+          <h3>Confirm and book</h3>
+          <p>Book your talent and we handle the contracts, invoicing and payment securely.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark-eyebrow">FIND YOUR SOUND</div>
+          <h2>Browse by <em>category</em></h2>
+        </div>
+        <div class="heading-side">
+          <p>Find the perfect performer for any occasion.</p>
+          <a class="arrow-link" href="#categories">View all categories <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="category-grid" id="category-grid"></div>
+      <div class="carousel-controls" aria-label="Category pages">
+        <button class="carousel-arrow" data-slide-step="-1" aria-label="Previous categories">←</button>
+        <div class="dots" id="category-dots"></div>
+        <button class="carousel-arrow" data-slide-step="1" aria-label="Next categories">→</button>
+        <span class="carousel-count" id="category-count"></span>
+      </div>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark-eyebrow">CURATED FOR YOU</div>
+          <h2>Featured <em>talent</em></h2>
+        </div>
+        <div class="heading-side">
+          <p>Hand-picked professionals ready to make your event unforgettable.</p>
+          <a class="arrow-link" href="#featured">Explore all talent <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="talent-grid" id="talent-grid"></div>
+      <div class="center-action">
+        <a href="#categories" class="button button-outline">Browse all talent <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="testimonial-section" id="testimonials">
+      <div class="testimonial-layout">
+        <div class="testimonial-photo">
+          <img id="quote-image" src="" alt="Client testimonial">
+          <span class="photo-caption">REAL EVENTS, REAL STORIES</span>
+        </div>
+
+        <div class="testimonial-inner">
+          <div class="eyebrow">WHAT CLIENTS SAY</div>
+          <h2>Good nights.<br><em>Great stories.</em></h2>
+          <div class="quote-mark" aria-hidden="true">“</div>
+          <blockquote id="quote-text"></blockquote>
+
+          <div class="quote-author">
+            <span class="author-avatar" id="author-avatar"></span>
+            <div>
+              <strong id="author-name"></strong>
+              <small id="author-event"></small>
+            </div>
+          </div>
+
+          <div class="testimonial-navigation">
+            <button type="button" data-review-step="-1" aria-label="Previous testimonial">←</button>
+            <div class="testimonial-controls" id="testimonial-dots"></div>
+            <button type="button" data-review-step="1" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-cta">
+      <div class="cta-orbit orbit-one"></div>
+      <div class="cta-orbit orbit-two"></div>
+      <div class="cta-content">
+        <div class="eyebrow cta-eyebrow"><span class="eyebrow-dot"></span> LET'S MAKE IT HAPPEN</div>
+        <h2>Ready to book<br>the <em>right talent?</em></h2>
+        <p>Tell us about your event and get free, no-obligation quotes from top performers in your area.</p>
+        <div class="cta-actions">
+          <button class="button button-light" data-open-quote>Get a Quote <span>↗</span></button>
+          <a class="button button-ghost" href="#categories">Browse Talent <span>→</span></a>
+        </div>
+        <small class="cta-note">No commitment. Just great possibilities.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#home">Sample <span>6</span></a>
+        <p>Discover and book top talent for your events. Secure booking, transparent pricing, satisfaction guaranteed.</p>
+        <div class="socials">
+          <a href="#footer" aria-label="Instagram">◎</a>
+          <a href="#footer" aria-label="X / Twitter">𝕏</a>
+          <a href="#footer" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>CATEGORIES</h3>
+        <a href="#categories">DJs</a><a href="#categories">Bands</a>
+        <a href="#categories">Singers</a><a href="#categories">Comedians</a>
+        <a href="#categories">Magicians</a><a href="#categories">Speakers</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>COMPANY</h3>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#footer">Blog</a><a href="#footer">Join as Talent</a>
+        <a href="#footer">Booking Status</a>
+      </div>
+
+      <div class="footer-column footer-contact">
+        <h3>NEED A HAND?</h3>
+        <p>Our team is here to help make your event a moment to remember.</p>
+        <a href="mailto:hello@sample6.com">hello@sample6.com ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Sample 6. All rights reserved.</span>
+      <div><a href="#footer">Privacy Policy</a><a href="#footer">Terms of Service</a></div>
+      <span class="footer-made">MADE FOR THE MOMENT <b>✳</b></span>
+    </div>
+  </footer>
+
+  <div class="language-widget">
+    <button class="language-button floating-language" aria-expanded="false" aria-label="Choose language">
+      🇺🇸 <span>EN</span>⌃
+    </button>
+    <div class="language-menu floating-language-menu" hidden>
+      <button data-language="EN">🇺🇸 English</button>
+      <button data-language="ES">🇪🇸 Español</button>
+      <button data-language="FR">🇫🇷 Français</button>
+    </div>
+  </div>
+
+  <div class="modal" id="quote-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-quote></div>
+    <section class="quote-dialog" role="dialog" aria-modal="true" aria-labelledby="quote-title">
+      <button class="modal-close" data-close-quote aria-label="Close">×</button>
+      <div class="eyebrow dark-eyebrow">YOUR EVENT STARTS HERE</div>
+      <h2 id="quote-title">Let's find your <em>talent.</em></h2>
+      <p>Tell us a little about what you’re planning. It only takes a minute.</p>
+
+      <form id="quote-form">
+        <label>What kind of talent?
+          <select name="category" required>
+            <option value="">Choose a category</option>
+            <option>DJs</option><option>Bands</option><option>Singers</option>
+            <option>Comedians</option><option>Magicians</option><option>Speakers</option>
+            <option>Children's Entertainers</option><option>Circus Performers</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Event location
+          <input name="location" required placeholder="City or ZIP code">
+        </label>
+        <label>Your email
+          <input name="email" required type="email" placeholder="you@example.com">
+        </label>
+        <button class="button" type="submit">Get my free quotes <span>↗</span></button>
+      </form>
+
+      <div class="form-success" id="form-success" role="status" hidden>
+        Thanks! Your event brief is ready. A booking specialist will be in touch.
+      </div>
+      <small class="modal-note">Free to request. No obligation to book.</small>
+    </section>
+  </div>
+
+  <div class="toast" id="search-toast" role="status" aria-live="polite"></div>
+</body>
+
+<script src="script.js"></script>
+</html>
